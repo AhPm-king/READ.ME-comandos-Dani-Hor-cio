@@ -1,48 +1,56 @@
-# $$ Config-geral: $$
-## Configuração inicial
+ <div align="center">
 
-*iniciar o git:*
+ # $Config-geral $
+
+ 
+
+### Configuração inicial:
+---
+
 ```
 git init
 ```
 
-*Nome pesoal:*
+## | `Nome pesoal` |
+---
 ```
-git config--global user.name "AQUI EU DIGITOMEU NOME"
-```
-
-*E-mail do github*
-```
-git config--global user.Email "AQUI EU DIGITO O GIT-EMAIL
+git config --global user.name "AQUI EU DIGITOMEU NOME"
 ```
 
-*Adicionar arquivos:*
+## | `E-mail do github` |
+---
+```
+git config --global user.email "AQUI EU DIGITO O GIT-EMAIL
+```
 
+## | `Adicionar arquivos` |
+---
 ```
 
 git add .
 
 ```
-*Criar checkpoint:*
+## | `Criar checkpoin` | 
+---
 ````
 
 git commit -m primeiro 'commit'
 
 ````
-*Adicionar repositorio do github:*
-
+## | `Adicionar repositorio do github` |
+---
 ````
 git remote add origin URL_DO_REPOSITORIO_NO_GITHUB
 ````
 
-*Alterar brach no repositório:*
+## | `Alterar brach no repositório` |
+---
+```
+git branch -M main
 
 ```
-git brach - M main
-
-```
-*Enviar arquivo:*
-
+## | `Enviar arquivo` |
+---
 ```
 git push -u origin main
 ```
